@@ -1,1 +1,4 @@
-Welcome to the XTREME-Cube wiki!
+# Welcome to the XTREME-Cube wiki!
+
+## All Pages
+- 
